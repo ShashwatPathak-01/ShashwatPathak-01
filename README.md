@@ -8,7 +8,11 @@
 </h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=fira+code&pause=1000&center=true&width=435&lines=Full-Stack+Developer%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB;Currently+Learning+React,+Nextjs%F0%9F%94%A5;Welcome+to+my+Profile%F0%9F%91%80 alt="Wait please..." /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=fira+code&pause=1000&center=true&width=435&lines=Full-Stack+Developer%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB;UI%2F+UX+Designer%F0%9F%92%95;Always+Learning+New+Things%F0%9F%94%A5;Feel+Free+to+Look+Around%F0%9F%91%80;Reach+Out+If+You+Need+Help%F0%9F%A4%9D" alt="Typing SVG" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ShashwatPathak-01/" align="center" ><img align="center"  alt="" src="https://visitor-badge.laobi.icu/badge?page_id=ShashwatPathak-01.ShashwatPathak-01"></a>
 </p>
 
 
