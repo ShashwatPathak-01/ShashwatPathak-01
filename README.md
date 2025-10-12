@@ -1,6 +1,8 @@
 # 💫 About Me:
 Hii I'm Shashwat Pathak<br>🌱 I’m currently learning React ,Nodejs<br>
 
+Hacktoberfest-2025
+
 [![An image of @shashwat_01's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shashwat_01)](https://holopin.io/@shashwat_01)
 
 ## 🌐 Socials:
