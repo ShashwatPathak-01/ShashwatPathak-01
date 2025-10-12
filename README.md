@@ -1,5 +1,19 @@
-# 💫 About Me:
-Hii I'm Shashwat Pathak<br>🌱 I’m currently learning React ,Nodejs<br>
+<div align="center">
+   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
+</div>
+
+<h1 align="center">
+  Hi, I'm Shashwat Pathak
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=fira+code&pause=1000&center=true&width=435&lines=Full-Stack+Developer%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB;Currently+Learning+React,+Nextjs%F0%9F%94%A5;Welcome+to+my+Profile%F0%9F%91%80 alt="Wait please..." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ShashwatPathak-01/" align="center" ><img align="center"  alt="" src="https://visitor-badge.laobi.icu/badge?page_id=ShashwatPathak-01.ShashwatPathak-01"></a>
+</p>
 
 # 🏆 Hacktoberfest-2025
 
