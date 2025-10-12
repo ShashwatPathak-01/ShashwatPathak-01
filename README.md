@@ -1,7 +1,7 @@
 # 💫 About Me:
 Hii I'm Shashwat Pathak<br>🌱 I’m currently learning React ,Nodejs<br>
 
-https://tree-nation.com/certificate/a305f0622cac82ab
+[![An image of @shashwat_01's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shashwat_01)](https://holopin.io/@shashwat_01)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shashwat_89_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashwat-pathak-775680255) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@_ShashwatPathak) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashwatpathak154@gmail.com) 
